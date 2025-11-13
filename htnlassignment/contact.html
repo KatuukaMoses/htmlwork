@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Katuuka Moses</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/profile.svg" alt="Profile" class="logo">
+        <div class="brand-text">
+          <h1>Katuuka Moses</h1>
+          <p class="role">Web developer &amp; IT technician</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="contact-content">
+      <h2>Contact Me</h2>
+      <p>Have a project or question? Reach out — I’ll respond as soon as I can.</p>
+
+      <ul class="contact-list">
+        <li><strong>Email:</strong> <a href="mailto:katuukamoses09@gmail.com">katuukamoses09@gmail.com</a></li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/katuukamoses09" target="_blank" rel="noopener">github.com/katuukamoses09</a></li>
+        <li><strong>LinkedIn:</strong> <a href="#" target="_blank" rel="noopener">Add your LinkedIn link</a></li>
+      </ul>
+
+      <form id="contactForm" class="contact-form" action="#" method="post" onsubmit="submitForm(event)">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" required>
+        </label>
+
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" required>
+        </label>
+
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+
+        <button class="btn" type="submit">Send Message</button>
+        <p id="formMsg" class="form-msg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Katuuka Moses</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
